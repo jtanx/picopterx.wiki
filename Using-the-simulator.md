@@ -9,11 +9,12 @@
     This will take a long time. When it says `GPS lock...`, press `CTRL+C`
 4. Run the simulator:
 
-     ~~~~~
-      ./ArduCopter.elf --home -31.98,115.818,10,0 --model hexa
-     ~~~~~
-5. Run `picopter`. It should connect on TCP 127.0.0.1:5760
-6. You can connect MAVProxy to e.g. tcp:127.0.0.1:5762 and MissionPlanner to tcp:127.0.0.1:5763
+    ~~~~~
+    ./ArduCopter.elf --home -31.98,115.818,10,0 --model quad
+    ~~~~~
+
+5. Run `picopter`. It should connect on TCP `127.0.0.1:5760`
+6. You can connect MAVProxy to e.g. `tcp:127.0.0.1:5762` and MissionPlanner to `tcp:127.0.0.1:5763`
 
 If you want to test serial instead, you can use `socat` to emulate one:
 
