@@ -14,7 +14,15 @@
     ~~~~~
 
 5. Run `picopter`. It should connect on TCP `127.0.0.1:5760`
+   From picopterx/code/
+~~~~~
+bin/picopter
+~~~~~
+
 6. You can connect MAVProxy to e.g. `tcp:127.0.0.1:5762` and MissionPlanner to `tcp:127.0.0.1:5763`
+~~~~~
+mavproxy.py --master=tcp:localhost:5762
+~~~~~
 
 If you want to test serial instead, you can use `socat` to emulate one:
 
