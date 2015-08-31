@@ -27,7 +27,7 @@ mavproxy.py --master=tcp:localhost:5762
 ~~~~~
 param set arming_check 0
 arm throttle
-rc3 1800
+rc 3 1800
 mode guided
 ~~~~~
 
