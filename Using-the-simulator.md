@@ -23,6 +23,13 @@ bin/picopter
 ~~~~~
 mavproxy.py --master=tcp:localhost:5762
 ~~~~~
+7. Take Off Using mavproxy.  You need to disable the arming checks, arm the copter, throttle up and set a mode.
+~~~~~
+param set arming_check 0
+arm throttle
+rc3 1800
+mode guided
+~~~~~
 
 If you want to test serial instead, you can use `socat` to emulate one:
 
