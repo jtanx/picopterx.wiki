@@ -1,31 +1,37 @@
 1. Clone the git repository: https://github.com/diydrones/ardupilot/
 2. Export the bin folder similar to: `export PATH=$PATH:$HOME/ardupilot/Tools/autotest`
    It is recommended to add this to your `~/.bashrc` file.
-3. cd into `ardupilot/ArduCopter` and run:
+3. cd into `ardupilot/ArduCopter`. To ensure that the simulator matches the physical platform, checkout the version of source code used on the Pixhawk - at the time of writing, this is 3.3-rc9.
+    
+     ~~~~~
+     git checkout 70c7e93dd2b92265b6eb41f8dee8dd250d52025b
+     git checkout -b 3.3-rc9
+     ~~~~~
+4. Run:
 
      ~~~~~
      sim_vehicle.sh -w
      ~~~~~
    
     This will take a long time. When it says `GPS lock...`, press `CTRL+C`
-4. Run the simulator:
+5. Run the simulator:
 
     ~~~~~
     ./ArduCopter.elf --home -31.98,115.818,10,0 --model quad
     ~~~~~
 
-5. Run `picopter`. It should connect on TCP `127.0.0.1:5760`
+6. Run `picopter`. It should connect on TCP `127.0.0.1:5760`
    From picopterx/code/
    ~~~~~
    bin/picopter
    ~~~~~
 
-6. You can connect MAVProxy to e.g. `tcp:127.0.0.1:5762` and MissionPlanner to `tcp:127.0.0.1:5763`
+7. You can connect MAVProxy to e.g. `tcp:127.0.0.1:5762` and MissionPlanner to `tcp:127.0.0.1:5763`
     ~~~~~
     mavproxy.py --master=tcp:localhost:5762
     ~~~~~
 
-7. Take Off Using mavproxy.  You need to disable the arming checks, arm the copter, throttle up and set a mode.
+8. Take Off Using mavproxy.  You need to disable the arming checks, arm the copter, throttle up and set a mode.
      ~~~~~
      param set arming_check 0
      arm throttle
@@ -33,7 +39,7 @@
      mode guided
      ~~~~~
 
-8. Alternatively, you can now take off by:
+9. Alternatively, you can now take off by:
      1. Disabling arming checks (as before)
      2. Arming the throttle (can be done either in Mission Planner/APM planner/MAVProxy)
      3. Sending the takeoff command from our GCS (dropdown menu from 'Begin Flight' button).
