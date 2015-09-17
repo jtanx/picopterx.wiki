@@ -20,6 +20,14 @@
     ./ArduCopter.elf --home -31.98,115.818,10,0 --model quad
     ~~~~~
 
+   I recommend running this command in a dedicated folder - over time it builds up data logs which take up space. Having it in a dedicated folder makes it easy to delete them once in a while. I also recommend adding this command as an alias in your bashrc file. E.g:
+
+     ~~~~~
+     alias ardusim="/home/pi/software/ardupilot/ArduCopter/ArduCopter.elf --home -31.98,115.818,10,0 --model quad"
+     ~~~~~
+
+    Then when you restart your terminal (or re-source `bashrc`) you can just type `ardusim` to start it.
+
 6. Run `picopter`. It should connect on TCP `127.0.0.1:5760`
    From picopterx/code/
    ~~~~~
