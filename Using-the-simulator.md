@@ -13,7 +13,7 @@
      sim_vehicle.sh -w
      ~~~~~
    
-    This will take a long time. When it says `GPS lock...`, press `CTRL+C`
+    This will take a long time. When it says `GPS lock...` (or when it errors because numpy is missing), press `CTRL+C`
 5. Run the simulator:
 
     ~~~~~
