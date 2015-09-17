@@ -48,7 +48,7 @@
      ~~~~~
 
 9. Alternatively, you can now take off by:
-     1. Disabling arming checks (as before)
+     1. Disabling arming checks (as before, or you can edit this parameter in the 'Full parameter list' option in Mission Planner)
      2. Arming the throttle (can be done either in Mission Planner/APM planner/MAVProxy)
      3. Sending the takeoff command from our GCS (dropdown menu from 'Begin Flight' button).
 
