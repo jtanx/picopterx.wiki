@@ -1,11 +1,11 @@
 1. Clone the git repository: https://github.com/diydrones/ardupilot/
 2. Export the bin folder similar to: `export PATH=$PATH:$HOME/ardupilot/Tools/autotest`
    It is recommended to add this to your `~/.bashrc` file.
-3. cd into `ardupilot/ArduCopter`. To ensure that the simulator matches the physical platform, checkout the version of source code used on the Pixhawk - at the time of writing, this is 3.3-rc9.
+3. cd into `ardupilot/ArduCopter`. To ensure that the simulator matches the physical platform, checkout the version of source code used on the Pixhawk - at the time of writing, this is 3.3-rc10.
     
      ~~~~~
-     git checkout 70c7e93dd2b92265b6eb41f8dee8dd250d52025b
-     git checkout -b 3.3-rc9
+     git checkout bec4e436306691ad2514e27e69cfedec8e4105b2
+     git checkout -b 3.3-rc10
      ~~~~~
 4. Run:
 
