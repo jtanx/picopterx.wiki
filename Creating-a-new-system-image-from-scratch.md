@@ -103,6 +103,13 @@
     ~~~~~
 
     Edit `lighttpd.conf` by altering to `server.document-root        = "/var/www"`
+19. To enable the exporting of logs from the web server:
+
+    ~~~~~
+    sudo pip install gpxpy pytz
+    mkdir /home/pi/logs
+    sudo chgrp www-data /home/pi/logs
+    ~~~~~
 19. Add our autorun script by modifying `/etc/rc.local` like [this](https://github.com/jtanx/picopterx/blob/master/system/etc/rc.local). You wil need to configure sudo to not require a password for this to work.
 20. Disable the terminal on `/dev/ttyACM0`: Follow the instructions [here](https://github.com/lurch/rpi-serial-console) to disable it.
 21. Reboot. When you login, you should see the software running when you do `screen -rd`
