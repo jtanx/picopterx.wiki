@@ -47,6 +47,7 @@
      mode guided
      ~~~~~
 
+     **NOTE**: As of 1/10/2015 (AC-3.3-rc10), there appears to be a bug in SITL (or perhaps that and that I'm running it in a VM). When you arm the throttle for the first time it may suddenly disarm with an "EKF Variance" error, dropping it into Land mode. This appears to not be an issue with our code, because I can reproduce this without running our code at all. It usually works fine after this if you just switch the mode back to Guided and re-arm.
 9. Alternatively, you can now take off by:
      1. Disabling arming checks (as before, or you can edit this parameter in the 'Full parameter list' option in Mission Planner)
      2. Arming the throttle (can be done either in Mission Planner/APM planner/MAVProxy)
