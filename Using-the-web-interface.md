@@ -13,8 +13,8 @@ Autonomous actions can be stopped at any time by either pressing the **All Stop*
 1. Ensure that the hexacopter is started and that it has a GPS lock. Ensure it is in PosHold mode.
 2. From the waypoints tab, click on the dropdown box next to "Begin Flight". Select "Take off". From the popup, specify the height that you wish to take off to and press Begin. The server is now waiting for authorisation to take off.
 
-   [[images/web2.jpg]]
-   [[images/web3.jpg]]
+   [[images/web2.png]]
+   [[images/web3.png]]
 3. Arm the hexacopter.
 4. Switch to GUIDED mode. The hexacopter should now be performing the automated takeoff. After the take-off is complete, ensure that the throttle stick on the controller is in the centre position to ensure that there is some thrust when switching back to manual mode.
 
@@ -26,7 +26,7 @@ Autonomous actions can be stopped at any time by either pressing the **All Stop*
     [[images/wpt1.jpg]]
 4. If you wish to specify specific points at which the markers should be at, use the waypoints editor. This is located below the map.
 
-     [[images/wpt2.jpg]]
+     [[images/wpt2.png]]
 5. In the waypoint editor, an altitude of 0 means that the altitude will not be changed. If set to any other value, this specifies the **absolute** altitude that the hexacopter will fly to (relative to ground/take-off point).
 6. Once the waypoints are entered, press "Edit" again to exit edit mode. Press "Begin Flight" to begin the mission.
 
@@ -44,7 +44,7 @@ Capturing pictures without any HUD data may be performed by going to the "Mappin
 ##Performing environmental mapping
 The environmental mapping routine is engaged by going to the Mapping tab and pressing "Begin mapping". From the popup, you must manually enter the rotation radius that you wish to use (e.g. 7m). If you click on "Auto (LIDAR)", it will use the current LIDAR value as the rotation radius. It will perform three rotations at this radius, increasing the altitude by 1m each rotation. 
 
-[[images/map1.jpg]]
+[[images/map1.png]]
 
 ###Downloading captured pictures from environmental mapping
 A directory listing of captured pictures is presented by going to [http://url/pics](http://url/pics). This can also be accessed by clicking on the "Download" button from the Mapping tab. As there are many pictures, use a tool like DownThemAll! to download them. Or better yet, connect via SFTP using FileZilla and download them that way.
@@ -55,11 +55,11 @@ The web interface allows you to use a joystick to control the hexacopter. This i
 ##Camera calibration
 The camera mode and thresholding settings can be calibrated directly from the web interface. This is accessible via "Other->Camera calibration". From the dropdown menu, it is possible to select the camera mode to use.
 
-[[images/cam1.jpg]]
+[[images/cam1.png]]
 
 Selecting the "Colour training" option allows the thresholding parameters to be configured. 
 
-[[images/cam2.jpg]]
+[[images/cam2.png]]
 
 You can use the sliders to manually set the threshold values, or can choose from one of the presets. Note that these only take effect when you press the tick button (manual set). You can also choose to perform an auto colour learning. Observing the camera feed, you should see a box in the centre of the frame. This is the area that will be used for colour training. The colour to be trained to should fill this box completely. Use the size adjusters (up/down buttons on the form) to adjust the size of this box. Once in position, press the auto learn button (the one that looks like an eye). The sliders should adjust to reflect the auto-learned values. Remember to switch out of camera calibration mode to resume object detection.
 
