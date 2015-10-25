@@ -30,6 +30,9 @@ Autonomous actions can be stopped at any time by either pressing the **All Stop*
 5. In the waypoint editor, an altitude of 0 means that the altitude will not be changed. If set to any other value, this specifies the **absolute** altitude that the hexacopter will fly to (relative to ground/take-off point).
 6. Once the waypoints are entered, press "Edit" again to exit edit mode. Press "Begin Flight" to begin the mission.
 
+### Spiral mode
+Spiral mode actually allows the hexacopter to either fly in a 2D circle, 2D spiral or 3D spiral. A 2D spiral is specified by two control points (waypoints 1 and 2). The first control point is always the centre of the spiral/circle. The second control point either specifies the radius of the circle or the starting point of the spiral. If provided with a third control point, a spiral pattern is created. The third control point specifies the end point of the spiral. At this point, it is still a 2D spiral. To make it a 3D spiral, you must specify the start and end altitudes using the waypoint editor. The start and end altitudes must be specified on the second and third control points. These values are both relative to the ground/launch point. If only one altitude is provided, it will remain a 2D spiral. 
+
 ##Perfoming user tracking
 The user tracking capability allows you to use your geolocation enabled device (e.g. smartphone) to make the hexacopter follow the location of your device. Since there is a possibility of your device sending bogus location data, currently the user tracker is geofenced to only accept locations that are roughly within James Oval.
 
