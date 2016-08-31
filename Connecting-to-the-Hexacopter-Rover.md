@@ -1,0 +1,2 @@
+1. Install a GCS of your choice. I use [MissionPlanner](http://ardupilot.org/planner/docs/common-install-mission-planner.html), although [APM Planner](http://www.ardupilot.com/planner2/index.html) also works (and runs on Linux)
+2. Either: Connect the USB cable directly from the Pixhawk/APM directly to your computer, or connect the wireless USB dongle to your computer. In either case, they should appear as a COM interface which you can select in your GCS.
